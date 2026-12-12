@@ -1,0 +1,23 @@
+Petualangan Gasing - belajar matematika lewat cerita dan game (versi 1.1)
+
+CARA PAKAI
+1. Buka Petualangan-Gasing.html dengan browser (Chrome, Edge, Firefox, Safari). Tidak perlu internet.
+   Dunia 3D memerlukan WebGL (ada di semua browser modern).
+2. Untuk dipasang di web sekolah/kampus: unggah satu file itu ke hosting, atau unggah isi folder "sumber".
+
+ISI FOLDER "sumber" (versi terpisah, untuk diedit)
+- index.html  : kerangka halaman
+- style.css   : tampilan
+- math.js     : pembuat soal dan pengecek jawaban
+- blocks.js   : tekstur blok, adegan misi 2D, Dunia Saya
+- semesta.js  : dunia 3D "Semesta Blok" (sudah dibundel bersama three.js, MIT)
+- app.js      : cerita, game, XP, lencana, penyimpanan progres
+
+KONTROL DUNIA 3D
+- HP: joystick kiri untuk berjalan, seret layar untuk memutar kamera, tombol Lompat.
+- Laptop: W A S D atau panah, Q/E putar kamera, Spasi lompat, Enter atau F untuk masuk gerbang.
+
+CATATAN
+- Progres tersimpan di browser yang dipakai (localStorage).
+- Gaya blok/voxel ini dibuat sendiri dan tidak memakai nama, karakter, atau tekstur Minecraft.
+- Terinspirasi metode Gasing (Gampang, Asyik, Menyenangkan) dari Prof. Yohanes Surya. Aplikasi ini tidak resmi dan bukan produk beliau atau lembaganya.
